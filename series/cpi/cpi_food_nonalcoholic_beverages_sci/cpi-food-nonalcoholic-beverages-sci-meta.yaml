@@ -1,0 +1,26 @@
+id: cpi_food_nonalcoholic_beverages_sci
+name: "CPI: Food and non-alcoholic beverages"
+name_fa: "شاخص قیمت مصرف‌کننده: خوراکی‌ها و آشامیدنی‌ها"
+description: "Food and non-alcoholic beverages component of the consumer price index for all households in Iran (urban and rural)."
+description_fa: "شاخص قیمت مصرف‌کننده خوراکی‌ها و آشامیدنی‌ها - کل خانوارهای کشور"
+source: sci
+source_url: https://amar.org.ir/prices
+frequency: monthly
+calendar: jalali
+unit: index
+multiplier: 1
+from: "1390-01"
+base_year: 1400
+price_basis: nominal
+seasonal_adjustment: nsa
+market: null
+coicop: "01"
+parent: cpi_food_beverages_tobacco_sci
+update: manual
+scraper: null
+expected_lag_days: 10
+status: active
+tags: [prices, inflation, food]
+notes: |
+  Imported from Statistical Centre of Iran file ts_national_140507 (Table 1, CPI of all households by month and main groups, base 1400=100), published 1405-08-13.
+  Row label in source: 01 - خوراكي‌ها و آشاميدني‌ها

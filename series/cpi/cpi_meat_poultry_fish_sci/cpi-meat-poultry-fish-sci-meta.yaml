@@ -1,0 +1,26 @@
+id: cpi_meat_poultry_fish_sci
+name: "CPI: Red and white meat and their products"
+name_fa: "شاخص قیمت مصرف‌کننده: گوشت قرمز و سفید و فرآورده‌های آنها"
+description: "Red and white meat and their products component of the consumer price index for all households in Iran (urban and rural)."
+description_fa: "شاخص قیمت مصرف‌کننده گوشت قرمز و سفید و فرآورده‌های آنها - کل خانوارهای کشور"
+source: sci
+source_url: https://amar.org.ir/prices
+frequency: monthly
+calendar: jalali
+unit: index
+multiplier: 1
+from: "1390-01"
+base_year: 1400
+price_basis: nominal
+seasonal_adjustment: nsa
+market: null
+coicop: null
+parent: cpi_food_sci
+update: manual
+scraper: null
+expected_lag_days: 10
+status: active
+tags: [prices, inflation, food]
+notes: |
+  Imported from Statistical Centre of Iran file ts_national_140507 (Table 1, CPI of all households by month and main groups, base 1400=100), published 1405-08-13.
+  Row label in source: گوشت قرمز و سفيد و فرآورده هائ آنها
